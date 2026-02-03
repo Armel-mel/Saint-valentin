@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Seras-tu ma Valentine ? 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <!-- PAGE 0 - INTRODUCTION MAGIQUE -->
+    <div id="page0" class="page active">
+        <div class="container intro-container">
+            <div class="intro-emoji">💌</div>
+            <h1 class="intro-title">Un moment qui change tout...</h1>
+            <p class="intro-subtitle">Lis chaque mot avec ton cœur 💭</p>
+            
+            <div class="speech-box">
+                <p class="speech-line"><span class="emoji-pulse">✨</span> Depuis le jour où je t'ai rencontré, tu es devenu la raison de mes sourires.</p>
+                <p class="speech-line" style="margin-top: 18px;"><span class="emoji-pulse">🌟</span> Chaque moment avec toi est magique, chaque conversation invaluable.</p>
+                <p class="speech-line" style="margin-top: 18px;"><span class="emoji-pulse">💖</span> Je veux vivre mille aventures avec toi, rire ensemble, grandir ensemble.</p>
+                <p class="speech-line" style="margin-top: 18px; font-size: 1.15em; color: #ff6b9d; font-weight: 700;"><span class="big-emoji">🎯</span> Alors voilà... avec tout le courage que je peux rassembler...</p>
+            </div>
+            
+            <button class="btn btn-yes intro-btn" onclick="goToPage(1)">Voir ma question 💕</button>
+            <div class="floating-hearts">
+                <span>💕</span><span>💖</span><span>💗</span><span>💝</span><span>💘</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 1 - LA GRANDE QUESTION -->
+    <div id="page1" class="page">
+        <div class="container question-container">
+            <div class="question-emoji">💫</div>
+            <h1 class="question-title">Veux-tu être ma Valentine ? 🌹</h1>
+            <p class="question-subtitle">Dis-moi la vérité...</p>
+            
+            <div class="button-wrapper">
+                <button class="btn btn-yes btn-large pulse" id="yesBtn1" onclick="finalYes()">
+                    <span class="btn-text">Oui ! ❤️</span>
+                    <span class="btn-glow"></span>
+                </button>
+                <button class="btn btn-no btn-large" id="noBtn1" onclick="goToPage(2)">
+                    <span class="btn-text">Non... 😢</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+            
+            <p class="hint-text">✨ La première réponse est toujours la bonne ✨</p>
+        </div>
+    </div>
+
+    <!-- PAGE 2 - INSISTANCE AMUSANTE -->
+    <div id="page2" class="page">
+        <div class="container insist-container">
+            <div class="insist-emoji bounce-hard">😭</div>
+            <h1>Allez... reviens sur ta réponse ! 💔</h1>
+            <p class="subtitle">Je vais te supplier poliment...</p>
+            
+            <div class="insist-message">
+                <p>🥺 Tu me brises le cœur là...</p>
+                <p style="margin-top: 15px;">💔 Je pensais vraiment avoir une chance...</p>
+            </div>
+            
+            <div class="button-wrapper">
+                <button class="btn btn-yes btn-large" onclick="goToPage(4)">
+                    <span class="btn-text">Oui finalement ! ✨</span>
+                </button>
+                <button class="btn btn-no btn-escape" id="noBtn2" onclick="escapeNo2()">
+                    <span class="btn-text">Non 😤</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 3 - DERNIER RECOURS -->
+    <div id="page3" class="page">
+        <div class="container final-container">
+            <div class="final-emoji spin">😤</div>
+            <h1>Tu n'as aucun choix maintenant... 🔒</h1>
+            <p class="subtitle">Le destin a parlé 🎯</p>
+            
+            <div class="final-message">
+                <p>😏 Tu croyais vraiment pouvoir dire non trois fois ?</p>
+                <p style="margin-top: 15px;">🎊 Je t'ai eu ! Et maintenant...</p>
+            </div>
+
+            <div class="button-wrapper">
+                <button class="btn btn-yes btn-huge neon-glow" onclick="finalYes()">
+                    <span class="btn-text">🎉 OUI !!! 💍✨ 🎉</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 4 - VICTOIRE FINALE -->
+    <div id="page4" class="page">
+        <div class="container victory-container">
+            <div class="victory-header">
+                <div class="victory-emoji float">🎊</div>
+                <h1 class="victory-title">TU ES MA VALENTINE ! 🥳💕</h1>
+                <p class="victory-subtitle">C'est officiel maintenant !</p>
+            </div>
+            
+            <div class="hearts-explosion">
+                <span class="heart heart-1">❤️</span>
+                <span class="heart heart-2">💕</span>
+                <span class="heart heart-3">💖</span>
+                <span class="heart heart-4">💗</span>
+                <span class="heart heart-5">💝</span>
+            </div>
+            
+            <div class="victory-message">
+                <p class="msg-line">✨ Je suis l'homme le plus heureux du monde ! ✨</p>
+                <p class="msg-line" style="margin-top: 15px;">🌹 Avec toi à mes côtés, je peux conquérir l'univers 🌹</p>
+                <p class="msg-line" style="margin-top: 15px;">💫 Tu as rendu ma vie complètement magique 💫</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particules d'amour -->
+    <div class="particles-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
